@@ -1,0 +1,10 @@
+#counter{
+    display:block;
+    text-align:center;
+    font-size:10em;
+}
+
+btnContainer{
+    display:block;
+    text-align:center;
+}
